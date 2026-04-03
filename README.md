@@ -8,5 +8,5 @@
     ecnologias:
 </h6> -->
 <div align="left">
- <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,flutter,dart,sass,html,css,javascript,typescript,jest,react,nextjs,nestjs" />
+ <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,flutter,dart,sass,html,css,javascript,typescript,jest,react,nextjs,nestjs,tailwind" />
 </div>
