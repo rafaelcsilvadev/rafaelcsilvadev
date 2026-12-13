@@ -14,7 +14,7 @@
 
 <hr>
 
-![TypeScript](https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,angular,dotnet,go,flutter,postgres,docker,aws)
+![TypeScript](https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,angular,dotnet,go,postgres,docker,aws)
 
 <hr>
 
